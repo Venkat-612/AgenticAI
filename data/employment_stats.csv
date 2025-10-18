@@ -1,0 +1,10 @@
+department,role,employment_rate,median_ctc_lpa,year,demand_level
+CSE,Data Scientist,0.78,9.5,2025,High
+CSE,Software Engineer,0.86,8.8,2025,High
+ECE,Embedded Engineer,0.72,7.2,2025,Medium
+ECE,VLSI Design,0.69,10.1,2025,Medium
+ME,Manufacturing Engineer,0.65,6.8,2025,Medium
+ME,Automotive Engineer,0.61,7.4,2025,Medium
+CIV,Structural Engineer,0.67,6.5,2025,Medium
+CIV,Project Manager,0.59,8.0,2025,Medium
+

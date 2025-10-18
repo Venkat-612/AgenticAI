@@ -1,0 +1,401 @@
+roll_no,department,name,graduation_year,gpa,skills,interests,extracurriculars,achievements
+CSE22001,CSE,Aarav Kumar,2025,8.6,Python; ML; Data Structures,AI; Robotics,Football; NCC,State-level football striker; NCC cadre
+ECE22002,ECE,Diya Sharma,2025,8.9,Embedded; C++; Signal Processing,IoT; VLSI,Bharatanatyam; Photography,Arangetram completed; College cultural head
+ME22003,ME,Hrithik Rao,2025,7.8,CAD; Thermo; MATLAB,Automotive; Aero,Cricket; Robotics,District cricket captain; RoboFest winner
+CIV22004,CIV,Meera Iyer,2025,9.1,AutoCAD; Project Mgmt; Surveying,Sustainable Design; GIS,Basketball; Debate,State debate finalist; Zone basketball guard
+IT22005,IT,Ananya Verma,2026,6.2,Java; HTML; CSS,Web; UI/UX,,
+CHE22006,CHE,Arjun Singh,2025,7.5,ChemEng; Safety; MATLAB,Process; Sustainability,Athletics,State 200m sprinter
+EEE22007,EEE,Kavya Rao,2024,9.5,Power Systems; Python,Energy; EVs,Music,Classical vocalist
+BIO22008,BIO,Neel Joshi,2025,8.1,Bioinformatics; R,Genomics; ML,NSS,NSS volunteer lead
+CSE22009,CSE,Saloni Gupta,2025,5.9,C; DSA,Competitive Programming,Cricket,Zonal U-19 bowler
+ECE22010,ECE,Aman Ali,2026,9.8,VHDL; Verilog; Python,Chip Design; AI,Theatre,National theatre finalist
+ME22011,ME,Ritika Menon,2025,7.0,SolidWorks; CNC,Manufacturing; Robotics,,SIH finalist
+CIV22012,CIV,Vikram Das,2026,8.4,GIS; AutoCAD,Urban Planning; Transport,Basketball; Debate; NCC,State basketball captain; Debate society president
+CSE22003,CSE,CSE Student 3,2026,9.7,Systems; Python,Energy; EVs,Bharatanatyam; Photography,National theatre finalist
+CSE22004,CSE,CSE Student 4,2024,8.3,DSA; Systems,Web; UI/UX,Music,SIH finalist
+CSE22005,CSE,CSE Student 5,2026,8.5,Systems; ML,Web; UI/UX,Music,Arangetram completed
+CSE22006,CSE,CSE Student 6,2025,7.2,Python; ML,AI; Robotics,Athletics,SIH finalist
+CSE22007,CSE,CSE Student 7,2025,8.2,ML; Systems,Genomics; ML,Basketball; Debate,District cricket captain
+CSE22008,CSE,CSE Student 8,2025,9.2,DSA; ML,IoT; VLSI,Cricket,SIH finalist
+CSE22009,CSE,CSE Student 9,2026,7.0,ML; DSA,Genomics; ML,Athletics,
+CSE22010,CSE,CSE Student 10,2025,9.6,Systems; ML,AI; Robotics,NSS,NCC cadre
+CSE22011,CSE,CSE Student 11,2024,9.8,DSA; Systems,Web; UI/UX,,Arangetram completed
+CSE22012,CSE,CSE Student 12,2026,6.6,ML; Systems,Web; UI/UX,Football; NCC,NCC cadre
+CSE22013,CSE,CSE Student 13,2024,8.9,Systems; DSA,Automotive; Aero,,
+CSE22014,CSE,CSE Student 14,2025,5.6,DSA; ML,AI; Robotics,NSS,NSS lead
+CSE22015,CSE,CSE Student 15,2026,5.9,ML; Python,Energy; EVs,,NCC cadre
+CSE22016,CSE,CSE Student 16,2026,7.5,Systems; Python,Automotive; Aero,Athletics,Arangetram completed
+CSE22017,CSE,CSE Student 17,2024,9.4,DSA; Systems,IoT; VLSI,Athletics,NCC cadre
+CSE22018,CSE,CSE Student 18,2024,7.4,Python; ML,Energy; EVs,Football; NCC,National theatre finalist
+CSE22019,CSE,CSE Student 19,2025,7.7,Systems; Python,IoT; VLSI,NSS,SIH finalist
+CSE22020,CSE,CSE Student 20,2025,6.7,Systems; ML,Automotive; Aero,,Zone basketball guard
+CSE22021,CSE,CSE Student 21,2025,7.3,DSA; Python,Sustainable Design; GIS,NSS,SIH finalist
+CSE22022,CSE,CSE Student 22,2024,8.0,Systems; DSA,IoT; VLSI,Music,National theatre finalist
+CSE22023,CSE,CSE Student 23,2026,6.3,ML; Systems,Energy; EVs,Bharatanatyam; Photography,National theatre finalist
+CSE22024,CSE,CSE Student 24,2026,5.9,Python; Systems,Energy; EVs,Music,
+CSE22025,CSE,CSE Student 25,2026,9.3,Python; Systems,Sustainable Design; GIS,Theatre,Zone basketball guard
+CSE22026,CSE,CSE Student 26,2026,9.3,DSA; ML,Energy; EVs,Theatre,NSS lead
+CSE22027,CSE,CSE Student 27,2026,5.9,Systems; DSA,Automotive; Aero,,State-level football striker
+CSE22028,CSE,CSE Student 28,2026,7.9,DSA; Systems,AI; Robotics,Basketball; Debate,District cricket captain
+CSE22029,CSE,CSE Student 29,2026,6.8,DSA; Python,Energy; EVs,Basketball; Debate,Zone basketball guard
+CSE22030,CSE,CSE Student 30,2024,7.1,Systems; DSA,Genomics; ML,Basketball; Debate,District cricket captain
+CSE22031,CSE,CSE Student 31,2025,9.3,Systems; Python,Automotive; Aero,Bharatanatyam; Photography,National theatre finalist
+CSE22032,CSE,CSE Student 32,2025,8.5,Python; DSA,AI; Robotics,Athletics,National theatre finalist
+CSE22033,CSE,CSE Student 33,2024,9.6,ML; Python,IoT; VLSI,NSS,
+CSE22034,CSE,CSE Student 34,2024,7.5,ML; Systems,AI; Robotics,Cricket,NCC cadre
+CSE22035,CSE,CSE Student 35,2026,8.6,DSA; Systems,IoT; VLSI,Cricket,Arangetram completed
+CSE22036,CSE,CSE Student 36,2025,5.6,Python; DSA,Web; UI/UX,Athletics,NSS lead
+CSE22037,CSE,CSE Student 37,2026,7.3,ML; DSA,Genomics; ML,NSS,State-level football striker
+CSE22038,CSE,CSE Student 38,2026,6.4,ML; Systems,Energy; EVs,,
+CSE22039,CSE,CSE Student 39,2024,8.4,ML; Python,Sustainable Design; GIS,Theatre,SIH finalist
+CSE22040,CSE,CSE Student 40,2025,8.7,Systems; ML,IoT; VLSI,Athletics,Arangetram completed
+CSE22041,CSE,CSE Student 41,2026,8.2,DSA; ML,Web; UI/UX,Music,Arangetram completed
+CSE22042,CSE,CSE Student 42,2026,8.5,Python; Systems,AI; Robotics,Cricket,SIH finalist
+CSE22043,CSE,CSE Student 43,2025,9.8,Systems; ML,Web; UI/UX,Cricket,SIH finalist
+CSE22044,CSE,CSE Student 44,2024,7.9,Python; Systems,Web; UI/UX,NSS,SIH finalist
+CSE22045,CSE,CSE Student 45,2026,7.9,DSA; Python,Energy; EVs,Bharatanatyam; Photography,NSS lead
+CSE22046,CSE,CSE Student 46,2025,9.0,DSA; Python,Energy; EVs,Athletics,District cricket captain
+CSE22047,CSE,CSE Student 47,2025,6.7,Systems; DSA,Sustainable Design; GIS,,State-level football striker
+CSE22048,CSE,CSE Student 48,2025,8.7,DSA; Systems,AI; Robotics,Cricket,Arangetram completed
+CSE22049,CSE,CSE Student 49,2026,9.6,Python; Systems,AI; Robotics,Bharatanatyam; Photography,NCC cadre
+CSE22050,CSE,CSE Student 50,2024,8.3,Python; ML,Genomics; ML,Bharatanatyam; Photography,SIH finalist
+ECE22003,ECE,ECE Student 3,2026,7.9,Signal Processing; VHDL,Automotive; Aero,Theatre,District cricket captain
+ECE22004,ECE,ECE Student 4,2024,5.6,Signal Processing; Embedded,Energy; EVs,,
+ECE22005,ECE,ECE Student 5,2024,6.4,Embedded; Signal Processing,Energy; EVs,Athletics,National theatre finalist
+ECE22006,ECE,ECE Student 6,2026,9.0,Signal Processing; VHDL,Genomics; ML,Basketball; Debate,National theatre finalist
+ECE22007,ECE,ECE Student 7,2026,8.2,Embedded; Verilog,Web; UI/UX,Cricket,State-level football striker
+ECE22008,ECE,ECE Student 8,2025,9.1,Verilog; Signal Processing,Automotive; Aero,Theatre,National theatre finalist
+ECE22009,ECE,ECE Student 9,2026,7.0,VHDL; Verilog,Automotive; Aero,Football; NCC,National theatre finalist
+ECE22010,ECE,ECE Student 10,2025,6.9,Verilog; Embedded,Genomics; ML,NSS,Zone basketball guard
+ECE22011,ECE,ECE Student 11,2025,6.5,Embedded; Verilog,Genomics; ML,Bharatanatyam; Photography,State-level football striker
+ECE22012,ECE,ECE Student 12,2025,9.2,VHDL; Verilog,Web; UI/UX,Theatre,District cricket captain
+ECE22013,ECE,ECE Student 13,2024,6.0,Verilog; Signal Processing,AI; Robotics,Theatre,SIH finalist
+ECE22014,ECE,ECE Student 14,2025,6.8,Embedded; Verilog,AI; Robotics,Basketball; Debate,National theatre finalist
+ECE22015,ECE,ECE Student 15,2026,5.8,Embedded; Verilog,Energy; EVs,Theatre,SIH finalist
+ECE22016,ECE,ECE Student 16,2024,6.9,Verilog; Signal Processing,AI; Robotics,,National theatre finalist
+ECE22017,ECE,ECE Student 17,2026,6.7,Signal Processing; Verilog,Energy; EVs,Cricket,District cricket captain
+ECE22018,ECE,ECE Student 18,2024,8.4,Verilog; Embedded,IoT; VLSI,NSS,
+ECE22019,ECE,ECE Student 19,2024,7.9,Signal Processing; Embedded,Web; UI/UX,Football; NCC,NSS lead
+ECE22020,ECE,ECE Student 20,2025,6.3,Embedded; Signal Processing,Web; UI/UX,Football; NCC,District cricket captain
+ECE22021,ECE,ECE Student 21,2026,5.6,Verilog; Signal Processing,IoT; VLSI,Basketball; Debate,NCC cadre
+ECE22022,ECE,ECE Student 22,2025,6.4,Verilog; Signal Processing,Web; UI/UX,Theatre,Arangetram completed
+ECE22023,ECE,ECE Student 23,2024,6.9,Signal Processing; Embedded,Web; UI/UX,Theatre,
+ECE22024,ECE,ECE Student 24,2025,6.1,Verilog; Signal Processing,Web; UI/UX,,National theatre finalist
+ECE22025,ECE,ECE Student 25,2024,8.3,Verilog; Embedded,Genomics; ML,Basketball; Debate,District cricket captain
+ECE22026,ECE,ECE Student 26,2025,5.6,VHDL; Signal Processing,AI; Robotics,Football; NCC,National theatre finalist
+ECE22027,ECE,ECE Student 27,2024,7.3,Signal Processing; Verilog,Web; UI/UX,Football; NCC,Arangetram completed
+ECE22028,ECE,ECE Student 28,2024,7.9,Signal Processing; Verilog,Energy; EVs,,NSS lead
+ECE22029,ECE,ECE Student 29,2026,8.2,Signal Processing; VHDL,IoT; VLSI,Cricket,National theatre finalist
+ECE22030,ECE,ECE Student 30,2026,6.0,Embedded; Verilog,Automotive; Aero,NSS,NSS lead
+ECE22031,ECE,ECE Student 31,2025,7.0,Embedded; Verilog,Sustainable Design; GIS,Basketball; Debate,
+ECE22032,ECE,ECE Student 32,2026,6.5,Embedded; VHDL,AI; Robotics,NSS,SIH finalist
+ECE22033,ECE,ECE Student 33,2025,9.9,Verilog; Signal Processing,IoT; VLSI,Athletics,NCC cadre
+ECE22034,ECE,ECE Student 34,2025,8.3,VHDL; Embedded,IoT; VLSI,,State-level football striker
+ECE22035,ECE,ECE Student 35,2024,8.1,Signal Processing; VHDL,Genomics; ML,Basketball; Debate,Zone basketball guard
+ECE22036,ECE,ECE Student 36,2024,6.0,Verilog; Embedded,Sustainable Design; GIS,Cricket,NCC cadre
+ECE22037,ECE,ECE Student 37,2026,8.1,Verilog; Signal Processing,AI; Robotics,Music,Zone basketball guard
+ECE22038,ECE,ECE Student 38,2024,8.4,Signal Processing; Verilog,Sustainable Design; GIS,Athletics,District cricket captain
+ECE22039,ECE,ECE Student 39,2024,7.8,Signal Processing; Embedded,Automotive; Aero,Bharatanatyam; Photography,
+ECE22040,ECE,ECE Student 40,2025,8.7,VHDL; Verilog,IoT; VLSI,Cricket,Arangetram completed
+ECE22041,ECE,ECE Student 41,2025,8.0,Embedded; Signal Processing,Energy; EVs,NSS,National theatre finalist
+ECE22042,ECE,ECE Student 42,2026,7.7,Signal Processing; Embedded,Energy; EVs,Theatre,District cricket captain
+ECE22043,ECE,ECE Student 43,2025,7.5,Verilog; Embedded,IoT; VLSI,Bharatanatyam; Photography,Arangetram completed
+ECE22044,ECE,ECE Student 44,2025,9.6,Embedded; Signal Processing,Genomics; ML,NSS,NCC cadre
+ECE22045,ECE,ECE Student 45,2025,7.6,VHDL; Verilog,Automotive; Aero,Football; NCC,State-level football striker
+ECE22046,ECE,ECE Student 46,2025,5.6,Verilog; VHDL,Web; UI/UX,Bharatanatyam; Photography,State-level football striker
+ECE22047,ECE,ECE Student 47,2024,7.1,VHDL; Verilog,Sustainable Design; GIS,NSS,Arangetram completed
+ECE22048,ECE,ECE Student 48,2024,6.1,VHDL; Verilog,AI; Robotics,Football; NCC,SIH finalist
+ECE22049,ECE,ECE Student 49,2025,7.5,VHDL; Embedded,IoT; VLSI,Basketball; Debate,
+ECE22050,ECE,ECE Student 50,2025,6.1,Signal Processing; Embedded,Energy; EVs,Football; NCC,State-level football striker
+ME22003,ME,ME Student 3,2025,5.8,Thermo; Manufacturing,Web; UI/UX,,
+ME22004,ME,ME Student 4,2024,6.5,Robotics; Manufacturing,Automotive; Aero,Athletics,SIH finalist
+ME22005,ME,ME Student 5,2026,5.7,Thermo; Robotics,AI; Robotics,Football; NCC,Arangetram completed
+ME22006,ME,ME Student 6,2026,8.5,Manufacturing; Thermo,Genomics; ML,Athletics,
+ME22007,ME,ME Student 7,2024,5.6,Manufacturing; Thermo,Energy; EVs,Theatre,
+ME22008,ME,ME Student 8,2025,7.7,Robotics; SolidWorks,Genomics; ML,Cricket,Arangetram completed
+ME22009,ME,ME Student 9,2025,6.3,Robotics; Thermo,IoT; VLSI,Football; NCC,
+ME22010,ME,ME Student 10,2026,8.6,Robotics; Thermo,IoT; VLSI,Theatre,NCC cadre
+ME22011,ME,ME Student 11,2024,7.9,SolidWorks; Thermo,Automotive; Aero,,District cricket captain
+ME22012,ME,ME Student 12,2025,6.5,Thermo; Manufacturing,Sustainable Design; GIS,,District cricket captain
+ME22013,ME,ME Student 13,2026,6.1,Robotics; Manufacturing,Sustainable Design; GIS,Bharatanatyam; Photography,
+ME22014,ME,ME Student 14,2026,7.6,SolidWorks; Thermo,IoT; VLSI,Basketball; Debate,NCC cadre
+ME22015,ME,ME Student 15,2026,9.5,SolidWorks; Robotics,Sustainable Design; GIS,Theatre,
+ME22016,ME,ME Student 16,2026,7.4,Manufacturing; Thermo,AI; Robotics,Basketball; Debate,NCC cadre
+ME22017,ME,ME Student 17,2025,7.9,Manufacturing; SolidWorks,IoT; VLSI,Athletics,Arangetram completed
+ME22018,ME,ME Student 18,2026,8.5,Robotics; Thermo,Genomics; ML,Athletics,SIH finalist
+ME22019,ME,ME Student 19,2026,8.4,Thermo; Manufacturing,Automotive; Aero,Basketball; Debate,
+ME22020,ME,ME Student 20,2026,7.5,Robotics; Thermo,Energy; EVs,Football; NCC,NCC cadre
+ME22021,ME,ME Student 21,2025,7.2,SolidWorks; Manufacturing,Automotive; Aero,Music,SIH finalist
+ME22022,ME,ME Student 22,2026,5.9,SolidWorks; Thermo,Genomics; ML,NSS,Zone basketball guard
+ME22023,ME,ME Student 23,2024,6.6,Robotics; Thermo,AI; Robotics,Theatre,NSS lead
+ME22024,ME,ME Student 24,2024,9.8,Manufacturing; Thermo,AI; Robotics,Athletics,District cricket captain
+ME22025,ME,ME Student 25,2025,5.9,SolidWorks; Thermo,Web; UI/UX,Cricket,State-level football striker
+ME22026,ME,ME Student 26,2025,8.7,Manufacturing; Robotics,IoT; VLSI,Music,State-level football striker
+ME22027,ME,ME Student 27,2024,7.0,SolidWorks; Thermo,IoT; VLSI,Bharatanatyam; Photography,National theatre finalist
+ME22028,ME,ME Student 28,2026,5.5,SolidWorks; Manufacturing,IoT; VLSI,Bharatanatyam; Photography,
+ME22029,ME,ME Student 29,2026,9.1,Robotics; SolidWorks,Genomics; ML,Bharatanatyam; Photography,National theatre finalist
+ME22030,ME,ME Student 30,2025,6.3,Robotics; SolidWorks,Web; UI/UX,NSS,Zone basketball guard
+ME22031,ME,ME Student 31,2024,8.8,Manufacturing; Thermo,IoT; VLSI,Theatre,National theatre finalist
+ME22032,ME,ME Student 32,2026,8.2,SolidWorks; Thermo,Energy; EVs,Theatre,NSS lead
+ME22033,ME,ME Student 33,2024,6.0,Thermo; Manufacturing,IoT; VLSI,Football; NCC,Zone basketball guard
+ME22034,ME,ME Student 34,2026,6.9,SolidWorks; Manufacturing,Energy; EVs,Bharatanatyam; Photography,NCC cadre
+ME22035,ME,ME Student 35,2026,6.3,Manufacturing; SolidWorks,Energy; EVs,Cricket,National theatre finalist
+ME22036,ME,ME Student 36,2026,8.1,Thermo; SolidWorks,IoT; VLSI,Basketball; Debate,
+ME22037,ME,ME Student 37,2026,8.4,SolidWorks; Robotics,Genomics; ML,Bharatanatyam; Photography,
+ME22038,ME,ME Student 38,2026,8.0,Manufacturing; SolidWorks,Automotive; Aero,Athletics,
+ME22039,ME,ME Student 39,2025,9.7,SolidWorks; Manufacturing,Energy; EVs,Music,NSS lead
+ME22040,ME,ME Student 40,2025,5.9,Thermo; Manufacturing,Automotive; Aero,Athletics,District cricket captain
+ME22041,ME,ME Student 41,2025,6.2,Thermo; Manufacturing,Sustainable Design; GIS,Athletics,District cricket captain
+ME22042,ME,ME Student 42,2026,7.1,Manufacturing; Robotics,Genomics; ML,Athletics,NSS lead
+ME22043,ME,ME Student 43,2025,9.8,Thermo; Manufacturing,Sustainable Design; GIS,Bharatanatyam; Photography,District cricket captain
+ME22044,ME,ME Student 44,2025,9.3,Thermo; Manufacturing,IoT; VLSI,Theatre,Arangetram completed
+ME22045,ME,ME Student 45,2025,7.7,SolidWorks; Manufacturing,IoT; VLSI,Cricket,
+ME22046,ME,ME Student 46,2024,7.2,Robotics; SolidWorks,Energy; EVs,Athletics,Arangetram completed
+ME22047,ME,ME Student 47,2024,6.8,Manufacturing; SolidWorks,Sustainable Design; GIS,Basketball; Debate,NCC cadre
+ME22048,ME,ME Student 48,2024,8.2,SolidWorks; Thermo,Web; UI/UX,Football; NCC,NSS lead
+ME22049,ME,ME Student 49,2025,9.0,SolidWorks; Manufacturing,Sustainable Design; GIS,Theatre,State-level football striker
+ME22050,ME,ME Student 50,2025,5.5,SolidWorks; Robotics,Automotive; Aero,Basketball; Debate,NCC cadre
+CIV22003,CIV,CIV Student 3,2024,8.5,AutoCAD; Project Mgmt,Automotive; Aero,Theatre,Zone basketball guard
+CIV22004,CIV,CIV Student 4,2025,8.4,Project Mgmt; Surveying,AI; Robotics,Bharatanatyam; Photography,Arangetram completed
+CIV22005,CIV,CIV Student 5,2024,6.2,Project Mgmt; Surveying,Automotive; Aero,NSS,SIH finalist
+CIV22006,CIV,CIV Student 6,2025,7.7,Project Mgmt; AutoCAD,Automotive; Aero,Football; NCC,State-level football striker
+CIV22007,CIV,CIV Student 7,2024,5.6,Surveying; Project Mgmt,Sustainable Design; GIS,Bharatanatyam; Photography,Zone basketball guard
+CIV22008,CIV,CIV Student 8,2026,7.3,AutoCAD; Surveying,Energy; EVs,,District cricket captain
+CIV22009,CIV,CIV Student 9,2024,6.2,AutoCAD; Project Mgmt,Energy; EVs,Basketball; Debate,State-level football striker
+CIV22010,CIV,CIV Student 10,2026,6.9,GIS; Project Mgmt,IoT; VLSI,Music,District cricket captain
+CIV22011,CIV,CIV Student 11,2025,9.3,Surveying; Project Mgmt,Automotive; Aero,Cricket,District cricket captain
+CIV22012,CIV,CIV Student 12,2025,7.6,Surveying; GIS,Automotive; Aero,Theatre,NSS lead
+CIV22013,CIV,CIV Student 13,2026,9.6,Project Mgmt; GIS,Automotive; Aero,Bharatanatyam; Photography,NCC cadre
+CIV22014,CIV,CIV Student 14,2026,6.4,Project Mgmt; Surveying,Genomics; ML,Basketball; Debate,National theatre finalist
+CIV22015,CIV,CIV Student 15,2026,9.5,Surveying; GIS,Sustainable Design; GIS,Theatre,District cricket captain
+CIV22016,CIV,CIV Student 16,2024,8.7,GIS; AutoCAD,IoT; VLSI,Basketball; Debate,NCC cadre
+CIV22017,CIV,CIV Student 17,2026,9.6,GIS; Project Mgmt,Energy; EVs,Bharatanatyam; Photography,National theatre finalist
+CIV22018,CIV,CIV Student 18,2025,6.2,Project Mgmt; Surveying,Energy; EVs,,District cricket captain
+CIV22019,CIV,CIV Student 19,2025,9.8,Surveying; GIS,AI; Robotics,,Zone basketball guard
+CIV22020,CIV,CIV Student 20,2025,8.3,GIS; Project Mgmt,Genomics; ML,Theatre,SIH finalist
+CIV22021,CIV,CIV Student 21,2024,6.0,Surveying; GIS,Web; UI/UX,Football; NCC,NSS lead
+CIV22022,CIV,CIV Student 22,2025,9.0,Surveying; AutoCAD,IoT; VLSI,NSS,Zone basketball guard
+CIV22023,CIV,CIV Student 23,2026,9.2,AutoCAD; GIS,Energy; EVs,,State-level football striker
+CIV22024,CIV,CIV Student 24,2026,7.7,AutoCAD; Surveying,IoT; VLSI,Football; NCC,Zone basketball guard
+CIV22025,CIV,CIV Student 25,2024,6.8,GIS; Surveying,Sustainable Design; GIS,Football; NCC,NCC cadre
+CIV22026,CIV,CIV Student 26,2026,9.9,Project Mgmt; AutoCAD,Web; UI/UX,Athletics,Arangetram completed
+CIV22027,CIV,CIV Student 27,2026,9.5,Project Mgmt; AutoCAD,AI; Robotics,Music,Zone basketball guard
+CIV22028,CIV,CIV Student 28,2026,7.4,GIS; AutoCAD,Energy; EVs,Basketball; Debate,National theatre finalist
+CIV22029,CIV,CIV Student 29,2025,6.1,AutoCAD; Project Mgmt,Energy; EVs,Cricket,National theatre finalist
+CIV22030,CIV,CIV Student 30,2024,7.1,Surveying; GIS,AI; Robotics,NSS,State-level football striker
+CIV22031,CIV,CIV Student 31,2026,7.5,AutoCAD; GIS,AI; Robotics,Theatre,District cricket captain
+CIV22032,CIV,CIV Student 32,2026,8.8,GIS; Project Mgmt,Energy; EVs,Cricket,State-level football striker
+CIV22033,CIV,CIV Student 33,2026,8.2,GIS; Project Mgmt,Energy; EVs,Basketball; Debate,District cricket captain
+CIV22034,CIV,CIV Student 34,2025,9.9,AutoCAD; Project Mgmt,Energy; EVs,Basketball; Debate,NCC cadre
+CIV22035,CIV,CIV Student 35,2024,9.7,GIS; Surveying,AI; Robotics,Theatre,NCC cadre
+CIV22036,CIV,CIV Student 36,2026,6.0,GIS; Project Mgmt,Automotive; Aero,Bharatanatyam; Photography,National theatre finalist
+CIV22037,CIV,CIV Student 37,2026,6.3,AutoCAD; Project Mgmt,Sustainable Design; GIS,Music,NSS lead
+CIV22038,CIV,CIV Student 38,2025,6.8,GIS; Project Mgmt,AI; Robotics,Music,Zone basketball guard
+CIV22039,CIV,CIV Student 39,2026,5.5,AutoCAD; Project Mgmt,AI; Robotics,Football; NCC,SIH finalist
+CIV22040,CIV,CIV Student 40,2025,7.7,Surveying; Project Mgmt,Energy; EVs,NSS,District cricket captain
+CIV22041,CIV,CIV Student 41,2026,9.6,Project Mgmt; AutoCAD,Sustainable Design; GIS,Theatre,National theatre finalist
+CIV22042,CIV,CIV Student 42,2026,7.3,GIS; Surveying,Genomics; ML,Basketball; Debate,District cricket captain
+CIV22043,CIV,CIV Student 43,2026,6.0,Project Mgmt; GIS,AI; Robotics,Theatre,NCC cadre
+CIV22044,CIV,CIV Student 44,2024,8.0,GIS; AutoCAD,IoT; VLSI,Athletics,Zone basketball guard
+CIV22045,CIV,CIV Student 45,2025,8.1,AutoCAD; Project Mgmt,Genomics; ML,Bharatanatyam; Photography,NCC cadre
+CIV22046,CIV,CIV Student 46,2025,8.6,Project Mgmt; GIS,Web; UI/UX,,NCC cadre
+CIV22047,CIV,CIV Student 47,2025,5.8,Project Mgmt; AutoCAD,Genomics; ML,NSS,SIH finalist
+CIV22048,CIV,CIV Student 48,2025,7.0,Project Mgmt; AutoCAD,Energy; EVs,,State-level football striker
+CIV22049,CIV,CIV Student 49,2024,9.2,Surveying; AutoCAD,Sustainable Design; GIS,,Arangetram completed
+CIV22050,CIV,CIV Student 50,2026,6.0,AutoCAD; GIS,AI; Robotics,Basketball; Debate,Arangetram completed
+IT22002,IT,IT Student 2,2025,6.8,Databases; UI/UX,Web; UI/UX,Basketball; Debate,Arangetram completed
+IT22003,IT,IT Student 3,2025,8.4,UI/UX; Java,Automotive; Aero,Cricket,District cricket captain
+IT22004,IT,IT Student 4,2024,9.7,UI/UX; Web,AI; Robotics,Football; NCC,National theatre finalist
+IT22005,IT,IT Student 5,2024,7.7,Java; Databases,IoT; VLSI,NSS,Arangetram completed
+IT22006,IT,IT Student 6,2026,9.4,Web; Java,Energy; EVs,Bharatanatyam; Photography,National theatre finalist
+IT22007,IT,IT Student 7,2026,9.7,Databases; Web,Sustainable Design; GIS,Bharatanatyam; Photography,State-level football striker
+IT22008,IT,IT Student 8,2026,7.0,Databases; Web,Genomics; ML,,Arangetram completed
+IT22009,IT,IT Student 9,2024,9.3,UI/UX; Java,Sustainable Design; GIS,Athletics,SIH finalist
+IT22010,IT,IT Student 10,2026,9.6,Web; Java,Sustainable Design; GIS,Theatre,Arangetram completed
+IT22011,IT,IT Student 11,2024,9.3,Java; Web,Automotive; Aero,Cricket,SIH finalist
+IT22012,IT,IT Student 12,2025,8.1,Web; Java,Sustainable Design; GIS,Athletics,Zone basketball guard
+IT22013,IT,IT Student 13,2026,7.5,Web; UI/UX,Energy; EVs,Theatre,Arangetram completed
+IT22014,IT,IT Student 14,2025,6.4,Java; Databases,Web; UI/UX,Football; NCC,District cricket captain
+IT22015,IT,IT Student 15,2024,8.0,Web; Databases,Automotive; Aero,NSS,
+IT22016,IT,IT Student 16,2024,5.9,Web; UI/UX,Web; UI/UX,Cricket,Arangetram completed
+IT22017,IT,IT Student 17,2024,9.8,Java; Databases,Web; UI/UX,Football; NCC,SIH finalist
+IT22018,IT,IT Student 18,2025,7.6,Web; Java,Energy; EVs,Music,State-level football striker
+IT22019,IT,IT Student 19,2026,7.1,Java; Databases,AI; Robotics,,National theatre finalist
+IT22020,IT,IT Student 20,2024,7.3,Web; Java,Automotive; Aero,Music,District cricket captain
+IT22021,IT,IT Student 21,2025,8.0,Java; Databases,Sustainable Design; GIS,Athletics,Arangetram completed
+IT22022,IT,IT Student 22,2025,9.6,Web; Java,Sustainable Design; GIS,Theatre,National theatre finalist
+IT22023,IT,IT Student 23,2026,9.4,Web; Java,Genomics; ML,NSS,SIH finalist
+IT22024,IT,IT Student 24,2024,8.9,Databases; UI/UX,Genomics; ML,Athletics,District cricket captain
+IT22025,IT,IT Student 25,2024,6.3,Databases; Java,Genomics; ML,Basketball; Debate,District cricket captain
+IT22026,IT,IT Student 26,2026,6.7,UI/UX; Web,Genomics; ML,NSS,NSS lead
+IT22027,IT,IT Student 27,2024,7.1,Java; Databases,Genomics; ML,NSS,NSS lead
+IT22028,IT,IT Student 28,2025,6.4,Databases; Java,IoT; VLSI,Athletics,NSS lead
+IT22029,IT,IT Student 29,2025,9.3,UI/UX; Databases,Web; UI/UX,Football; NCC,
+IT22030,IT,IT Student 30,2024,5.7,UI/UX; Java,AI; Robotics,Music,NCC cadre
+IT22031,IT,IT Student 31,2025,6.9,Java; Databases,Automotive; Aero,Theatre,District cricket captain
+IT22032,IT,IT Student 32,2024,7.6,Databases; Java,Genomics; ML,Music,State-level football striker
+IT22033,IT,IT Student 33,2025,8.1,Java; Databases,Sustainable Design; GIS,Football; NCC,
+IT22034,IT,IT Student 34,2025,8.3,UI/UX; Databases,Web; UI/UX,NSS,NCC cadre
+IT22035,IT,IT Student 35,2026,7.6,Web; Databases,Automotive; Aero,NSS,NCC cadre
+IT22036,IT,IT Student 36,2024,8.5,Web; UI/UX,Sustainable Design; GIS,Cricket,NCC cadre
+IT22037,IT,IT Student 37,2024,8.5,UI/UX; Web,Sustainable Design; GIS,Basketball; Debate,Zone basketball guard
+IT22038,IT,IT Student 38,2024,7.6,Databases; Java,Sustainable Design; GIS,Football; NCC,Arangetram completed
+IT22039,IT,IT Student 39,2025,5.7,UI/UX; Databases,Web; UI/UX,Bharatanatyam; Photography,NSS lead
+IT22040,IT,IT Student 40,2025,6.2,Web; Java,Sustainable Design; GIS,Music,Zone basketball guard
+IT22041,IT,IT Student 41,2026,8.0,Java; Web,Automotive; Aero,Music,District cricket captain
+IT22042,IT,IT Student 42,2026,6.2,Databases; Java,Sustainable Design; GIS,Bharatanatyam; Photography,District cricket captain
+IT22043,IT,IT Student 43,2026,6.0,UI/UX; Web,AI; Robotics,Bharatanatyam; Photography,NCC cadre
+IT22044,IT,IT Student 44,2024,7.1,Databases; UI/UX,Web; UI/UX,Bharatanatyam; Photography,District cricket captain
+IT22045,IT,IT Student 45,2026,7.2,Java; Web,IoT; VLSI,Cricket,NCC cadre
+IT22046,IT,IT Student 46,2025,9.1,Java; Databases,Energy; EVs,Basketball; Debate,District cricket captain
+IT22047,IT,IT Student 47,2024,7.6,Databases; UI/UX,Sustainable Design; GIS,NSS,
+IT22048,IT,IT Student 48,2026,6.2,Web; Databases,Web; UI/UX,Cricket,District cricket captain
+IT22049,IT,IT Student 49,2025,8.6,Web; UI/UX,Automotive; Aero,Music,NSS lead
+IT22050,IT,IT Student 50,2025,7.8,Databases; UI/UX,Genomics; ML,Bharatanatyam; Photography,State-level football striker
+CHE22002,CHE,CHE Student 2,2026,6.8,Communication; Basics,Web; UI/UX,Bharatanatyam; Photography,District cricket captain
+CHE22003,CHE,CHE Student 3,2024,7.3,Basics; Communication,IoT; VLSI,Football; NCC,Zone basketball guard
+CHE22004,CHE,CHE Student 4,2026,7.5,Communication; Teamwork,Sustainable Design; GIS,Music,State-level football striker
+CHE22005,CHE,CHE Student 5,2025,7.4,Communication; Teamwork,AI; Robotics,Theatre,Arangetram completed
+CHE22006,CHE,CHE Student 6,2026,7.2,Communication; Basics,IoT; VLSI,Cricket,NSS lead
+CHE22007,CHE,CHE Student 7,2025,8.7,Teamwork; Communication,Sustainable Design; GIS,Theatre,NSS lead
+CHE22008,CHE,CHE Student 8,2025,7.0,Teamwork; Communication,Sustainable Design; GIS,NSS,National theatre finalist
+CHE22009,CHE,CHE Student 9,2024,7.8,Communication; Basics,IoT; VLSI,Football; NCC,NSS lead
+CHE22010,CHE,CHE Student 10,2026,7.9,Teamwork; Basics,IoT; VLSI,Cricket,National theatre finalist
+CHE22011,CHE,CHE Student 11,2024,9.0,Communication; Teamwork,Genomics; ML,Athletics,National theatre finalist
+CHE22012,CHE,CHE Student 12,2024,6.9,Teamwork; Communication,AI; Robotics,Football; NCC,State-level football striker
+CHE22013,CHE,CHE Student 13,2024,9.2,Teamwork; Basics,Web; UI/UX,Cricket,Zone basketball guard
+CHE22014,CHE,CHE Student 14,2026,9.2,Teamwork; Basics,Genomics; ML,Athletics,NCC cadre
+CHE22015,CHE,CHE Student 15,2025,8.0,Basics; Teamwork,Automotive; Aero,Basketball; Debate,Arangetram completed
+CHE22016,CHE,CHE Student 16,2025,6.0,Communication; Basics,Sustainable Design; GIS,Bharatanatyam; Photography,SIH finalist
+CHE22017,CHE,CHE Student 17,2024,8.0,Basics; Communication,Web; UI/UX,Music,State-level football striker
+CHE22018,CHE,CHE Student 18,2025,6.5,Basics; Communication,Energy; EVs,Athletics,
+CHE22019,CHE,CHE Student 19,2025,8.6,Basics; Communication,Web; UI/UX,,District cricket captain
+CHE22020,CHE,CHE Student 20,2024,6.5,Communication; Teamwork,Energy; EVs,NSS,NSS lead
+CHE22021,CHE,CHE Student 21,2024,9.5,Communication; Basics,Genomics; ML,Music,SIH finalist
+CHE22022,CHE,CHE Student 22,2026,7.1,Teamwork; Communication,AI; Robotics,NSS,District cricket captain
+CHE22023,CHE,CHE Student 23,2024,8.2,Communication; Basics,Automotive; Aero,Cricket,National theatre finalist
+CHE22024,CHE,CHE Student 24,2026,9.0,Communication; Basics,IoT; VLSI,Football; NCC,
+CHE22025,CHE,CHE Student 25,2026,7.5,Communication; Teamwork,Sustainable Design; GIS,Bharatanatyam; Photography,NSS lead
+CHE22026,CHE,CHE Student 26,2025,7.0,Basics; Teamwork,Automotive; Aero,Music,NSS lead
+CHE22027,CHE,CHE Student 27,2024,9.9,Teamwork; Basics,Automotive; Aero,Basketball; Debate,NCC cadre
+CHE22028,CHE,CHE Student 28,2025,9.8,Teamwork; Communication,IoT; VLSI,NSS,State-level football striker
+CHE22029,CHE,CHE Student 29,2025,7.6,Teamwork; Basics,Web; UI/UX,,
+CHE22030,CHE,CHE Student 30,2025,6.6,Teamwork; Basics,Automotive; Aero,Music,Arangetram completed
+CHE22031,CHE,CHE Student 31,2026,9.3,Teamwork; Communication,Sustainable Design; GIS,,NCC cadre
+CHE22032,CHE,CHE Student 32,2024,8.9,Communication; Teamwork,Web; UI/UX,,State-level football striker
+CHE22033,CHE,CHE Student 33,2024,8.9,Communication; Basics,Automotive; Aero,Basketball; Debate,SIH finalist
+CHE22034,CHE,CHE Student 34,2026,7.8,Communication; Teamwork,IoT; VLSI,Bharatanatyam; Photography,NCC cadre
+CHE22035,CHE,CHE Student 35,2025,7.3,Communication; Teamwork,Sustainable Design; GIS,Music,
+CHE22036,CHE,CHE Student 36,2025,6.9,Communication; Teamwork,Sustainable Design; GIS,,Arangetram completed
+CHE22037,CHE,CHE Student 37,2025,6.1,Communication; Teamwork,IoT; VLSI,Bharatanatyam; Photography,State-level football striker
+CHE22038,CHE,CHE Student 38,2025,9.2,Basics; Teamwork,Sustainable Design; GIS,Bharatanatyam; Photography,State-level football striker
+CHE22039,CHE,CHE Student 39,2026,7.6,Basics; Communication,IoT; VLSI,Athletics,District cricket captain
+CHE22040,CHE,CHE Student 40,2026,7.6,Basics; Communication,Automotive; Aero,Cricket,Zone basketball guard
+CHE22041,CHE,CHE Student 41,2024,6.0,Teamwork; Communication,Sustainable Design; GIS,Cricket,District cricket captain
+CHE22042,CHE,CHE Student 42,2025,6.5,Communication; Basics,IoT; VLSI,Music,District cricket captain
+CHE22043,CHE,CHE Student 43,2025,9.6,Communication; Basics,Web; UI/UX,,State-level football striker
+CHE22044,CHE,CHE Student 44,2025,8.3,Basics; Communication,Sustainable Design; GIS,Music,District cricket captain
+CHE22045,CHE,CHE Student 45,2025,7.0,Basics; Communication,Genomics; ML,Athletics,NCC cadre
+CHE22046,CHE,CHE Student 46,2026,8.5,Teamwork; Basics,Web; UI/UX,Bharatanatyam; Photography,District cricket captain
+CHE22047,CHE,CHE Student 47,2025,5.7,Basics; Communication,Energy; EVs,Bharatanatyam; Photography,State-level football striker
+CHE22048,CHE,CHE Student 48,2025,5.7,Teamwork; Communication,Energy; EVs,NSS,Arangetram completed
+CHE22049,CHE,CHE Student 49,2026,6.7,Basics; Teamwork,AI; Robotics,Basketball; Debate,NCC cadre
+CHE22050,CHE,CHE Student 50,2025,5.9,Basics; Communication,IoT; VLSI,NSS,Arangetram completed
+EEE22002,EEE,EEE Student 2,2024,6.6,Power Systems; Control,AI; Robotics,NSS,NCC cadre
+EEE22003,EEE,EEE Student 3,2024,6.6,Control; Python,Energy; EVs,Theatre,Zone basketball guard
+EEE22004,EEE,EEE Student 4,2024,6.0,Power Systems; Python,Automotive; Aero,,State-level football striker
+EEE22005,EEE,EEE Student 5,2024,9.8,Matlab; Control,Web; UI/UX,Athletics,NCC cadre
+EEE22006,EEE,EEE Student 6,2024,9.7,Power Systems; Matlab,Genomics; ML,NSS,State-level football striker
+EEE22007,EEE,EEE Student 7,2025,7.1,Power Systems; Python,Sustainable Design; GIS,Music,Arangetram completed
+EEE22008,EEE,EEE Student 8,2026,8.3,Python; Control,Sustainable Design; GIS,NSS,SIH finalist
+EEE22009,EEE,EEE Student 9,2025,8.2,Control; Power Systems,IoT; VLSI,Bharatanatyam; Photography,District cricket captain
+EEE22010,EEE,EEE Student 10,2025,9.5,Python; Control,Energy; EVs,,NCC cadre
+EEE22011,EEE,EEE Student 11,2026,5.7,Power Systems; Matlab,AI; Robotics,,District cricket captain
+EEE22012,EEE,EEE Student 12,2026,9.0,Python; Power Systems,Genomics; ML,Bharatanatyam; Photography,District cricket captain
+EEE22013,EEE,EEE Student 13,2024,8.8,Control; Matlab,Genomics; ML,Bharatanatyam; Photography,Zone basketball guard
+EEE22014,EEE,EEE Student 14,2025,9.5,Python; Power Systems,AI; Robotics,Music,
+EEE22015,EEE,EEE Student 15,2025,7.6,Power Systems; Python,Genomics; ML,,SIH finalist
+EEE22016,EEE,EEE Student 16,2024,5.6,Power Systems; Python,Automotive; Aero,Athletics,District cricket captain
+EEE22017,EEE,EEE Student 17,2025,9.4,Matlab; Power Systems,IoT; VLSI,Theatre,NSS lead
+EEE22018,EEE,EEE Student 18,2025,6.3,Control; Python,IoT; VLSI,Cricket,
+EEE22019,EEE,EEE Student 19,2024,6.7,Control; Python,Sustainable Design; GIS,Basketball; Debate,District cricket captain
+EEE22020,EEE,EEE Student 20,2026,9.7,Power Systems; Python,Energy; EVs,Athletics,State-level football striker
+EEE22021,EEE,EEE Student 21,2026,7.0,Matlab; Power Systems,Genomics; ML,Football; NCC,State-level football striker
+EEE22022,EEE,EEE Student 22,2026,9.3,Python; Matlab,Sustainable Design; GIS,Cricket,State-level football striker
+EEE22023,EEE,EEE Student 23,2024,7.0,Control; Matlab,AI; Robotics,Music,State-level football striker
+EEE22024,EEE,EEE Student 24,2026,9.3,Control; Python,Genomics; ML,Theatre,
+EEE22025,EEE,EEE Student 25,2024,8.8,Matlab; Control,AI; Robotics,NSS,District cricket captain
+EEE22026,EEE,EEE Student 26,2024,8.7,Python; Control,Sustainable Design; GIS,Basketball; Debate,NSS lead
+EEE22027,EEE,EEE Student 27,2026,9.9,Python; Power Systems,Web; UI/UX,Music,Zone basketball guard
+EEE22028,EEE,EEE Student 28,2025,8.9,Power Systems; Python,IoT; VLSI,Music,Arangetram completed
+EEE22029,EEE,EEE Student 29,2026,9.9,Control; Power Systems,Automotive; Aero,NSS,NSS lead
+EEE22030,EEE,EEE Student 30,2025,8.4,Power Systems; Python,IoT; VLSI,Bharatanatyam; Photography,
+EEE22031,EEE,EEE Student 31,2025,8.1,Matlab; Power Systems,Sustainable Design; GIS,Theatre,Zone basketball guard
+EEE22032,EEE,EEE Student 32,2025,8.7,Matlab; Python,Automotive; Aero,Bharatanatyam; Photography,Arangetram completed
+EEE22033,EEE,EEE Student 33,2025,7.0,Power Systems; Python,AI; Robotics,,Arangetram completed
+EEE22034,EEE,EEE Student 34,2024,8.9,Control; Power Systems,Automotive; Aero,NSS,Arangetram completed
+EEE22035,EEE,EEE Student 35,2026,9.1,Control; Matlab,Web; UI/UX,NSS,District cricket captain
+EEE22036,EEE,EEE Student 36,2026,6.1,Matlab; Python,Sustainable Design; GIS,Football; NCC,District cricket captain
+EEE22037,EEE,EEE Student 37,2026,6.4,Python; Matlab,IoT; VLSI,Cricket,Zone basketball guard
+EEE22038,EEE,EEE Student 38,2026,8.9,Control; Matlab,IoT; VLSI,Football; NCC,Arangetram completed
+EEE22039,EEE,EEE Student 39,2025,7.1,Python; Power Systems,Web; UI/UX,,Arangetram completed
+EEE22040,EEE,EEE Student 40,2024,9.3,Control; Power Systems,Automotive; Aero,Basketball; Debate,National theatre finalist
+EEE22041,EEE,EEE Student 41,2026,9.1,Power Systems; Control,Automotive; Aero,Theatre,District cricket captain
+EEE22042,EEE,EEE Student 42,2026,6.1,Control; Matlab,IoT; VLSI,,
+EEE22043,EEE,EEE Student 43,2024,5.9,Matlab; Python,Sustainable Design; GIS,Bharatanatyam; Photography,SIH finalist
+EEE22044,EEE,EEE Student 44,2025,8.5,Matlab; Power Systems,AI; Robotics,Cricket,National theatre finalist
+EEE22045,EEE,EEE Student 45,2025,8.1,Power Systems; Python,Genomics; ML,Athletics,National theatre finalist
+EEE22046,EEE,EEE Student 46,2024,7.9,Control; Python,IoT; VLSI,Bharatanatyam; Photography,National theatre finalist
+EEE22047,EEE,EEE Student 47,2024,5.7,Power Systems; Matlab,AI; Robotics,Music,NSS lead
+EEE22048,EEE,EEE Student 48,2026,6.4,Control; Python,AI; Robotics,Cricket,National theatre finalist
+EEE22049,EEE,EEE Student 49,2024,8.6,Power Systems; Matlab,IoT; VLSI,Music,National theatre finalist
+EEE22050,EEE,EEE Student 50,2025,5.6,Python; Control,Web; UI/UX,Athletics,SIH finalist
+BIO22002,BIO,BIO Student 2,2026,8.1,Genomics; R,Web; UI/UX,Cricket,NCC cadre
+BIO22003,BIO,BIO Student 3,2024,8.8,Bioinformatics; Genomics,AI; Robotics,NSS,Zone basketball guard
+BIO22004,BIO,BIO Student 4,2025,6.5,ML; R,Genomics; ML,NSS,NCC cadre
+BIO22005,BIO,BIO Student 5,2026,6.9,R; Bioinformatics,Sustainable Design; GIS,Basketball; Debate,NSS lead
+BIO22006,BIO,BIO Student 6,2026,7.7,Genomics; Bioinformatics,AI; Robotics,Football; NCC,Zone basketball guard
+BIO22007,BIO,BIO Student 7,2024,7.0,R; Bioinformatics,Genomics; ML,Music,National theatre finalist
+BIO22008,BIO,BIO Student 8,2026,8.8,ML; R,Sustainable Design; GIS,Cricket,NSS lead
+BIO22009,BIO,BIO Student 9,2025,7.7,Genomics; Bioinformatics,Energy; EVs,Music,NSS lead
+BIO22010,BIO,BIO Student 10,2024,7.4,ML; R,Web; UI/UX,Music,National theatre finalist
+BIO22011,BIO,BIO Student 11,2026,6.6,R; Genomics,IoT; VLSI,Football; NCC,District cricket captain
+BIO22012,BIO,BIO Student 12,2024,9.8,ML; R,Energy; EVs,Athletics,NSS lead
+BIO22013,BIO,BIO Student 13,2024,8.0,Bioinformatics; Genomics,Genomics; ML,Music,SIH finalist
+BIO22014,BIO,BIO Student 14,2026,6.4,Bioinformatics; ML,Sustainable Design; GIS,,Arangetram completed
+BIO22015,BIO,BIO Student 15,2026,7.7,Genomics; ML,Automotive; Aero,Basketball; Debate,
+BIO22016,BIO,BIO Student 16,2025,7.6,Bioinformatics; Genomics,Web; UI/UX,,
+BIO22017,BIO,BIO Student 17,2025,7.8,R; ML,Energy; EVs,Theatre,National theatre finalist
+BIO22018,BIO,BIO Student 18,2024,7.8,Genomics; ML,Genomics; ML,Athletics,NSS lead
+BIO22019,BIO,BIO Student 19,2024,9.3,ML; Genomics,Sustainable Design; GIS,Cricket,SIH finalist
+BIO22020,BIO,BIO Student 20,2025,7.4,Bioinformatics; ML,Sustainable Design; GIS,Bharatanatyam; Photography,State-level football striker
+BIO22021,BIO,BIO Student 21,2025,9.5,Bioinformatics; ML,Genomics; ML,Football; NCC,Zone basketball guard
+BIO22022,BIO,BIO Student 22,2026,9.1,Genomics; ML,Energy; EVs,Music,NCC cadre
+BIO22023,BIO,BIO Student 23,2025,7.2,Bioinformatics; R,Energy; EVs,Music,National theatre finalist
+BIO22024,BIO,BIO Student 24,2026,6.5,Bioinformatics; ML,Energy; EVs,,NCC cadre
+BIO22025,BIO,BIO Student 25,2025,7.6,ML; Genomics,IoT; VLSI,Music,NSS lead
+BIO22026,BIO,BIO Student 26,2025,6.7,ML; Bioinformatics,IoT; VLSI,Music,NSS lead
+BIO22027,BIO,BIO Student 27,2025,7.7,Bioinformatics; ML,Automotive; Aero,Basketball; Debate,Zone basketball guard
+BIO22028,BIO,BIO Student 28,2024,7.3,ML; Bioinformatics,IoT; VLSI,Basketball; Debate,
+BIO22029,BIO,BIO Student 29,2026,8.5,Genomics; Bioinformatics,Energy; EVs,,State-level football striker
+BIO22030,BIO,BIO Student 30,2024,9.0,Genomics; R,Web; UI/UX,Basketball; Debate,National theatre finalist
+BIO22031,BIO,BIO Student 31,2025,7.2,ML; Bioinformatics,IoT; VLSI,Football; NCC,State-level football striker
+BIO22032,BIO,BIO Student 32,2026,7.9,R; Bioinformatics,Genomics; ML,,National theatre finalist
+BIO22033,BIO,BIO Student 33,2026,7.4,Genomics; R,Automotive; Aero,Cricket,District cricket captain
+BIO22034,BIO,BIO Student 34,2025,7.1,Genomics; ML,Genomics; ML,Basketball; Debate,State-level football striker
+BIO22035,BIO,BIO Student 35,2025,7.3,ML; Bioinformatics,Genomics; ML,Football; NCC,Zone basketball guard
+BIO22036,BIO,BIO Student 36,2024,8.3,R; Genomics,Genomics; ML,Cricket,State-level football striker
+BIO22037,BIO,BIO Student 37,2024,7.4,Bioinformatics; Genomics,IoT; VLSI,Basketball; Debate,National theatre finalist
+BIO22038,BIO,BIO Student 38,2026,8.9,R; Bioinformatics,Energy; EVs,Football; NCC,Zone basketball guard
+BIO22039,BIO,BIO Student 39,2025,6.5,Genomics; Bioinformatics,Sustainable Design; GIS,,
+BIO22040,BIO,BIO Student 40,2025,6.4,Genomics; R,Energy; EVs,Basketball; Debate,SIH finalist
+BIO22041,BIO,BIO Student 41,2024,9.0,Genomics; R,Sustainable Design; GIS,Music,NSS lead
+BIO22042,BIO,BIO Student 42,2025,8.0,Genomics; Bioinformatics,IoT; VLSI,Music,National theatre finalist
+BIO22043,BIO,BIO Student 43,2025,7.4,R; ML,IoT; VLSI,Theatre,SIH finalist
+BIO22044,BIO,BIO Student 44,2024,7.0,Genomics; ML,Web; UI/UX,NSS,National theatre finalist
+BIO22045,BIO,BIO Student 45,2024,7.2,R; Genomics,IoT; VLSI,NSS,National theatre finalist
+BIO22046,BIO,BIO Student 46,2026,6.3,Bioinformatics; R,AI; Robotics,NSS,NSS lead
+BIO22047,BIO,BIO Student 47,2025,7.8,Genomics; Bioinformatics,Genomics; ML,Football; NCC,NSS lead
+BIO22048,BIO,BIO Student 48,2025,8.5,ML; Bioinformatics,Web; UI/UX,Football; NCC,District cricket captain
+BIO22049,BIO,BIO Student 49,2025,7.7,R; Bioinformatics,Automotive; Aero,Music,SIH finalist
+BIO22050,BIO,BIO Student 50,2025,5.6,Genomics; R,Energy; EVs,Cricket,

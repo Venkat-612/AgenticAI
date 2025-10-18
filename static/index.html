@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic AI Insights Generator</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .main-content {
+            padding: 40px;
+        }
+        
+        .search-section {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .search-section h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        
+        .input-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        
+        .input-group select, .input-group input {
+            padding: 12px 15px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            min-width: 200px;
+        }
+        
+        .btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: transform 0.2s;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        
+        .results {
+            display: none;
+        }
+        
+        .profile-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .profile-card h3 {
+            color: #4facfe;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+        
+        .profile-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+        }
+        
+        .info-item {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        .info-item strong {
+            color: #333;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .pathway {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        
+        .pathway h3 {
+            color: #d63031;
+            margin-bottom: 15px;
+            font-size: 1.4em;
+        }
+        
+        .opportunities {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .opportunities h4 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .opportunities ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .opportunities li {
+            background: #e8f4fd;
+            margin: 5px 0;
+            padding: 8px 12px;
+            border-radius: 5px;
+            border-left: 4px solid #4facfe;
+        }
+        
+        .employment-stats {
+            background: #e8f5e8;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .employment-stats h4 {
+            color: #2d5016;
+            margin-bottom: 10px;
+        }
+        
+        .stat-item {
+            background: white;
+            padding: 10px;
+            margin: 5px 0;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #666;
+        }
+        
+        .error {
+            background: #ffe6e6;
+            color: #d63031;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 20px 0;
+            border-left: 4px solid #d63031;
+        }
+        
+        .roadmap-section {
+            background: #f0f8ff;
+            border-radius: 10px;
+            padding: 25px;
+            margin-top: 20px;
+        }
+        
+        .roadmap-section h3 {
+            color: #1e3a8a;
+            margin-bottom: 20px;
+        }
+        
+        .roadmap-item {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        
+        .roadmap-item h4 {
+            color: #1e3a8a;
+            margin-bottom: 10px;
+        }
+        
+        .roadmap-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .roadmap-item li {
+            background: #e0f2fe;
+            margin: 5px 0;
+            padding: 8px 12px;
+            border-radius: 5px;
+            border-left: 4px solid #0ea5e9;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎓 Agentic AI Insights Generator</h1>
+            <p>Discover your academic, career, and extracurricular pathways</p>
+        </div>
+        
+        <div class="main-content">
+            <div class="search-section">
+                <h2>🔍 Find Student Insights</h2>
+                <div class="input-group">
+                    <select id="departmentSelect">
+                        <option value="">Select Department</option>
+                        <option value="CSE">Computer Science (CSE)</option>
+                        <option value="ECE">Electronics (ECE)</option>
+                        <option value="ME">Mechanical (ME)</option>
+                        <option value="CIV">Civil (CIV)</option>
+                    </select>
+                    <input type="text" id="rollNumberInput" placeholder="Enter Roll Number (e.g., CSE22001)" />
+                    <button class="btn" onclick="searchStudent()">Get Insights</button>
+                </div>
+                <div style="margin-top: 15px; color: #666;">
+                    <strong>Sample Roll Numbers:</strong> CSE22001, ECE22002, ME22003, CIV22004
+                </div>
+            </div>
+            
+            <div id="loading" class="loading" style="display: none;">
+                <h3>🤖 Analyzing student profile...</h3>
+                <p>Generating personalized insights and recommendations</p>
+            </div>
+            
+            <div id="error" class="error" style="display: none;"></div>
+            
+            <div id="results" class="results">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const API_BASE = 'http://127.0.0.1:8000';
+        
+        async function searchStudent() {
+            const rollNumber = document.getElementById('rollNumberInput').value.trim();
+            const department = document.getElementById('departmentSelect').value;
+            
+            if (!rollNumber) {
+                showError('Please enter a roll number');
+                return;
+            }
+            
+            showLoading();
+            hideError();
+            
+            try {
+                // Get all data in parallel
+                const [profile, suggestions, employment, roadmap] = await Promise.all([
+                    fetch(`${API_BASE}/student/${rollNumber}/profile`).then(r => r.json()),
+                    fetch(`${API_BASE}/student/${rollNumber}/multi-path-suggestions`).then(r => r.json()),
+                    fetch(`${API_BASE}/student/${rollNumber}/employment-stats`).then(r => r.json()),
+                    fetch(`${API_BASE}/student/${rollNumber}/roadmap`).then(r => r.json())
+                ]);
+                
+                displayResults(profile, suggestions, employment, roadmap);
+                
+            } catch (error) {
+                showError(`Error: ${error.message}. Make sure the server is running and the roll number exists.`);
+            } finally {
+                hideLoading();
+            }
+        }
+        
+        function showLoading() {
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('results').style.display = 'none';
+        }
+        
+        function hideLoading() {
+            document.getElementById('loading').style.display = 'none';
+        }
+        
+        function showError(message) {
+            const errorDiv = document.getElementById('error');
+            errorDiv.textContent = message;
+            errorDiv.style.display = 'block';
+            document.getElementById('results').style.display = 'none';
+        }
+        
+        function hideError() {
+            document.getElementById('error').style.display = 'none';
+        }
+        
+        function displayResults(profile, suggestions, employment, roadmap) {
+            const resultsDiv = document.getElementById('results');
+            
+            resultsDiv.innerHTML = `
+                <div class="profile-card">
+                    <h3>👤 Student Profile</h3>
+                    <div class="profile-info">
+                        <div class="info-item">
+                            <strong>Name:</strong> ${profile.name}
+                        </div>
+                        <div class="info-item">
+                            <strong>Roll Number:</strong> ${profile.roll_no}
+                        </div>
+                        <div class="info-item">
+                            <strong>Department:</strong> ${profile.department}
+                        </div>
+                        <div class="info-item">
+                            <strong>Graduation Year:</strong> ${profile.graduation_year}
+                        </div>
+                        <div class="info-item">
+                            <strong>GPA:</strong> ${profile.gpa}
+                        </div>
+                        <div class="info-item">
+                            <strong>Skills:</strong> ${profile.skills.join(', ')}
+                        </div>
+                        <div class="info-item">
+                            <strong>Interests:</strong> ${profile.interests.join(', ')}
+                        </div>
+                        <div class="info-item">
+                            <strong>Extracurriculars:</strong> ${profile.extracurriculars.join(', ')}
+                        </div>
+                        <div class="info-item">
+                            <strong>Achievements:</strong> ${profile.achievements.join(', ')}
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="pathway">
+                    <h3>🎯 Academic Pathway</h3>
+                    <div class="opportunities">
+                        <h4>Career Opportunities</h4>
+                        <ul>
+                            ${suggestions.suggestions.academic.opportunities.map(opp => `<li>${opp}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div class="employment-stats">
+                        <h4>Employment Statistics (${profile.graduation_year})</h4>
+                        ${suggestions.suggestions.academic.employment_success.map(stat => `
+                            <div class="stat-item">
+                                <span><strong>${stat.role}:</strong></span>
+                                <span>${(stat.employment_rate * 100).toFixed(1)}% employment rate, ₹${stat.median_ctc_lpa}L median CTC</span>
+                            </div>
+                        `).join('')}
+                    </div>
+                </div>
+                
+                <div class="pathway">
+                    <h3>🏆 Sports/Extracurricular Pathway</h3>
+                    <div class="opportunities">
+                        <h4>Opportunities</h4>
+                        <ul>
+                            ${suggestions.suggestions.sports.opportunities.map(opp => `<li>${opp}</li>`).join('')}
+                        </ul>
+                    </div>
+                    ${suggestions.suggestions.sports.parallel_careers ? `
+                        <div class="opportunities">
+                            <h4>Parallel Career Paths</h4>
+                            <ul>
+                                ${suggestions.suggestions.sports.parallel_careers.map(career => `<li>${career}</li>`).join('')}
+                            </ul>
+                        </div>
+                    ` : ''}
+                </div>
+                
+                <div class="pathway">
+                    <h3>🔄 Hybrid Pathway</h3>
+                    <div class="opportunities">
+                        <h4>Combined Opportunities</h4>
+                        <ul>
+                            ${suggestions.suggestions.hybrid.opportunities.map(opp => `<li>${opp}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="roadmap-section">
+                    <h3>🗺️ Actionable Roadmap</h3>
+                    
+                    <div class="roadmap-item">
+                        <h4>📚 Academic Development (6-12 months)</h4>
+                        <ul>
+                            ${roadmap.academic.short_term.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <h4>🎓 Academic Development (2-3 years)</h4>
+                        <ul>
+                            ${roadmap.academic.long_term.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <h4>⚽ Sports/Extracurricular (6-12 months)</h4>
+                        <ul>
+                            ${roadmap.sports.short_term.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <h4>🏅 Sports/Extracurricular (2-3 years)</h4>
+                        <ul>
+                            ${roadmap.sports.long_term.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <h4>⚖️ Hybrid Approach (6-12 months)</h4>
+                        <ul>
+                            ${roadmap.hybrid.short_term.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                    
+                    <div class="roadmap-item">
+                        <h4>🎯 Hybrid Approach (2-3 years)</h4>
+                        <ul>
+                            ${roadmap.hybrid.long_term.map(item => `<li>${item}</li>`).join('')}
+                        </ul>
+                    </div>
+                </div>
+            `;
+            
+            resultsDiv.style.display = 'block';
+        }
+        
+        // Allow Enter key to trigger search
+        document.getElementById('rollNumberInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                searchStudent();
+            }
+        });
+    </script>
+</body>
+</html>
+
