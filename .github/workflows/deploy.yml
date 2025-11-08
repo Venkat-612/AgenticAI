@@ -1,0 +1,36 @@
+name: Deploy to Render
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Trigger Render deployment
+        run: |
+          if [ "${{ github.event_name }}" == "push" ]; then
+            curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}" || echo "Render hook not configured yet"
+          fi
+        shell: bash
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Lint with basic checks
+        run: |
+          python -m py_compile app/main.py app/routers.py app/schemas.py rag/chains.py rag/vectorstore.py utils/config.py

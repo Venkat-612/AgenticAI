@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+*.log
+.pytest_cache/
+.coverage
+vectors/corpus.faiss
+vectors/corpus.npy
+build/
+dist/
+*.egg-info/
+.git/
